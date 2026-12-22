@@ -51,15 +51,17 @@ Mi objetivo es crecer profesionalmente en el mundo de la tecnología, especialme
 
 ## 🚀 Proyectos destacados
 
-### LV DENTAL SOFT
-Sistema de gestión para clínicas odontológicas, desarrollado con el objetivo de integrar los procesos administrativos y clínicos de una clínica dental.
+### SOFT-SALUD
+Proyecto de software para el sector salud. Se encuentra en desarrollo y su repositorio oficial está disponible en GitHub.
 
 **Tecnologías:** C#, .NET y SQL Server.
+
+**Repositorio:** https://github.com/lensito/SOFT-SALUD
 
 ### Portafolio profesional
 Mi espacio personal para presentar mis proyectos, conocimientos, avances y trayectoria en tecnología.
 
-🌐 **Visitar:** https://lensito.github.io
+🌐 **Visitar:** https://lensito.github.io/portafolio.github.io/
 
 ### Laboratorios de ciberseguridad
 Espacio destinado a documentar prácticas, investigaciones y aprendizajes relacionados con la seguridad informática y el hacking ético.
@@ -79,7 +81,9 @@ Espacio destinado a documentar prácticas, investigaciones y aprendizajes relaci
 ## 🌐 Conecta conmigo
 
 - 💻 GitHub: https://github.com/lensito
-- 🌍 Portafolio: https://lensito.github.io
+- 🌍 Portafolio: https://lensito.github.io/portafolio.github.io/
+- ✉️ Correo: LeisiValencio@outlook.com
+- 💼 LinkedIn: https://www.linkedin.com/in/leisi-a-valencio-m-424992342/
 
 ---
 
